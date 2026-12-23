@@ -9,8 +9,8 @@ The AI model runs locally; nothing is uploaded.
 
 | Platform | Installer | Size |
 |---|---|---|
-| **macOS** 13 or later (Apple silicon and Intel) | [Presentation-Agent-macOS.dmg](https://github.com/ramialsalman86/presentation-agent-apps/releases/download/v1.0.0/Presentation-Agent-macOS.dmg) | 26 MB |
-| **Windows** 10/11, 64-bit | [Presentation-Agent-Windows-Setup.exe](https://github.com/ramialsalman86/presentation-agent-apps/releases/download/v1.0.0/Presentation-Agent-Windows-Setup.exe) | 17 MB |
+| **macOS** 13 or later (Apple silicon and Intel) | [Presentation-Agent-macOS.dmg](https://github.com/ramialsalman86/presentation-agent-apps/releases/latest/download/Presentation-Agent-macOS.dmg) | 26 MB |
+| **Windows** 10/11, 64-bit | [Presentation-Agent-Windows-Setup.exe](https://github.com/ramialsalman86/presentation-agent-apps/releases/latest/download/Presentation-Agent-Windows-Setup.exe) | 17 MB |
 
 All versions are on the [Releases page](https://github.com/ramialsalman86/presentation-agent-apps/releases).
 
@@ -34,9 +34,16 @@ On first launch, pick an AI model to download (one time). The app recommends one
 - **Edit by asking** — "make this slide more concise", "add a slide about risks", "switch to a dark theme".
 - **Edit directly** — click to select, double-click to edit text, drag to move, format from the toolbar; undo/redo.
 - **Six designed themes** and 13 layouts: title, agenda, key points, comparison, pillars, big numbers, timeline, charts, quote, image + text, table, section, closing.
+- **Flags its own numbers** — when a deck is built from your documents, every figure that can't be traced back to them is highlighted on the slide, with a "⚠ N figures not found in your documents" badge. Can be switched off in Settings for the final version.
 - **Present** full-screen, and **export** to PowerPoint (editable text) or PDF.
 
 ![Editor with assistant](screenshots/editor.png)
+
+### Every figure is checked against your sources
+
+Numbers that don't appear in your documents (here a percentage the model computed itself) are marked directly on the slide, so you know exactly what to verify before presenting.
+
+![Unverified figure marked on a slide](screenshots/unverified.png)
 
 ## AI models
 
