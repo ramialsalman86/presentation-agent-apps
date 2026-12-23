@@ -33,8 +33,9 @@ On first launch, pick an AI model to download (one time). The app recommends one
 - **Live progress** — current step, elapsed time and generation speed are always visible.
 - **Edit by asking** — "make this slide more concise", "add a slide about risks", "switch to a dark theme".
 - **Edit directly** — click to select, double-click to edit text, drag to move, format from the toolbar; undo/redo.
+- **Balanced layouts** — comparison columns, cards, steps and big numbers are always filled evenly; the app re-asks the model when a layout comes back lopsided.
 - **Six designed themes** and 13 layouts: title, agenda, key points, comparison, pillars, big numbers, timeline, charts, quote, image + text, table, section, closing.
-- **Flags its own numbers** — when a deck is built from your documents, every figure that can't be traced back to them is highlighted on the slide, with a "⚠ N figures not found in your documents" badge. Can be switched off in Settings for the final version.
+- **Flags its own numbers** — when a deck is built from your documents, every figure that can't be traced back to them is highlighted on the slide, and the editor shows how many figures on the current slide need checking. Can be switched off in Settings for the final version.
 - **Present** full-screen, and **export** to PowerPoint (editable text) or PDF.
 
 ![Editor with assistant](screenshots/editor.png)
