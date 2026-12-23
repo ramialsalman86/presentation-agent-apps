@@ -42,7 +42,12 @@ Made from one prompt, no manual editing:
 ## Features
 
 - **Works from your documents** — facts and figures come from your files, with sources in the speaker notes.
-- **Flags its own numbers** — any figure that can't be traced back to your documents is highlighted on the slide, and the editor shows how many need checking (bottom-right example above). Switch off in Settings for the final version.
+- **Shows where to look before the meeting** — every figure on a slide is checked against your documents, quietly:
+  - quoted from your documents → unmarked
+  - **calculated** from them (a ratio, change or difference) → dotted underline; hover to see the formula, e.g. "€9,800 − €7,400"
+  - **no basis** in your documents → soft amber underline
+
+  The editor shows "N without a source · N calculated" for the current slide. No banners on the slide; switch off in Settings for the final version.
 - **Balanced, clean layouts** — 13 layouts (title, agenda, key points, comparison, pillars, big numbers, timeline, charts, quote, image + text, table, section, closing) and 6 themes. Columns, cards and steps are always filled evenly.
 - **Present** full-screen, **export** to PowerPoint (editable text) or PDF.
 
